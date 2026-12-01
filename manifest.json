@@ -1,8 +1,8 @@
 {
-    "version":  "3.1.0",
-    "download_url":  "https://github.com/JV885/RepairPOS-Release/releases/download/v3.1.0/RepairPOS_Setup_v3.1.0.exe",
-    "sha256":  "361926dd0906dee075e7dd81d9cac8475ea7e9f50bb72facc84702b23c6aa4c8",
-    "size":  12691695,
-    "release_notes":  "• Release v3.1.0 — Multi-Computer Cloud Vault & Reporting Upgrades\n• Added Cloud Account Vault: Auto-syncs shop catalog and tickets across computers upon login\n• Added direct-to-disk Vector PDF & high-contrast Daylight PNG report exports\n• Added individual transaction deletion with automatic inventory stock return\n• Added full ticket specification editing and ticket deletion in workbench\n• Added automated 180-day ticket lifecycle purge on startup\n• Added editable 180-day unclaimed device policy & warranty in settings\n• Fixed date comparison bug and eliminated double-counted transactions in ledger",
-    "released_at":  "2026-11-08 22:40:07"
+    "version":  "3.1.1",
+    "download_url":  "https://github.com/JV885/RepairPOS-Release/releases/download/v3.1.1/RepairPOS_Setup_v3.1.1.exe",
+    "sha256":  "64d95d98b1c32f04749bac712a5278ec90892de4ae1a9b36510abcdffcd7c8b6",
+    "size":  12746328,
+    "release_notes":  "Updater reliability release.\n\n- Fixed updates failing with \"checksum mismatch\" after a release asset was re-uploaded.\n- Downloads now retry once and detect truncated transfers.\n- The installer is checked against its published size and Windows executable header.\n- Errors name the actual failure instead of \"checksum or network error\".\n- Manifest generation is automated and cross-checked against GitHub\u0027s asset digest.",
+    "released_at":  "2026-12-01 16:16:25"
 }
