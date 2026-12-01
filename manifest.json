@@ -1,8 +1,8 @@
 {
-    "version":  "3.1.2",
-    "download_url":  "https://github.com/JV885/RepairPOS-Release/releases/download/v3.1.2/RepairPOS_Setup_v3.1.2.exe",
-    "sha256":  "f432dc907c3746cd9babc2ed118ce9dcd1774cef8ba8140ea8a7b4d2a80db98c",
-    "size":  12747341,
-    "release_notes":  "Silent in-app updates.\n\n- Updates now install without the setup wizard: RepairPOS closes and reopens on the new version.\n- The installer runs very-silent in the background and relaunches the app when done.\n- Installation is logged to %TEMP% so a failed update can be diagnosed.\n- A failed silent launch falls back to the visible installer instead of leaving the app closed.",
-    "released_at":  "2026-12-01 16:24:12"
+    "version":  "3.1.3",
+    "download_url":  "https://github.com/JV885/RepairPOS-Release/releases/download/v3.1.3/RepairPOS_Setup_v3.1.3.exe",
+    "sha256":  "dc0562457108db1ebd18494689ba6e456d2e45ff94ff83ef7f6de68dd596ed0c",
+    "size":  12749062,
+    "release_notes":  "Silent, prompt-free updates and login persistence.\n\n- Updates install without opening the setup wizard.\n- After this update installs, Windows stops asking for administrator approval:\n  the app can replace its own files, so later updates are close-and-reopen only.\n- Fixed \"Keep me signed in on this computer\" being ignored: RepairPOS now reads\n  the saved session before showing the login screen instead of racing startup.\n- Removed stale copies of old executables left behind by previous installers.\n- Programs and Features now shows one RepairPOS entry instead of a stale one.",
+    "released_at":  "2026-12-01 16:54:24"
 }
