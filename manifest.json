@@ -1,8 +1,8 @@
 {
-    "version":  "3.1.1",
-    "download_url":  "https://github.com/JV885/RepairPOS-Release/releases/download/v3.1.1/RepairPOS_Setup_v3.1.1.exe",
-    "sha256":  "64d95d98b1c32f04749bac712a5278ec90892de4ae1a9b36510abcdffcd7c8b6",
-    "size":  12746328,
-    "release_notes":  "Updater reliability release.\n\n- Fixed updates failing with \"checksum mismatch\" after a release asset was re-uploaded.\n- Downloads now retry once and detect truncated transfers.\n- The installer is checked against its published size and Windows executable header.\n- Errors name the actual failure instead of \"checksum or network error\".\n- Manifest generation is automated and cross-checked against GitHub\u0027s asset digest.",
-    "released_at":  "2026-12-01 16:16:25"
+    "version":  "3.1.2",
+    "download_url":  "https://github.com/JV885/RepairPOS-Release/releases/download/v3.1.2/RepairPOS_Setup_v3.1.2.exe",
+    "sha256":  "f432dc907c3746cd9babc2ed118ce9dcd1774cef8ba8140ea8a7b4d2a80db98c",
+    "size":  12747341,
+    "release_notes":  "Silent in-app updates.\n\n- Updates now install without the setup wizard: RepairPOS closes and reopens on the new version.\n- The installer runs very-silent in the background and relaunches the app when done.\n- Installation is logged to %TEMP% so a failed update can be diagnosed.\n- A failed silent launch falls back to the visible installer instead of leaving the app closed.",
+    "released_at":  "2026-12-01 16:24:12"
 }
