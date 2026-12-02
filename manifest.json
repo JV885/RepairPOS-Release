@@ -1,8 +1,8 @@
 {
-    "version":  "3.1.6",
-    "download_url":  "https://github.com/JV885/RepairPOS-Release/releases/download/v3.1.6/RepairPOS_Setup_v3.1.6.exe",
-    "sha256":  "0ea4c193daa3d0520c88c59461250eb503e4d97b3e07b67bce6b4641e2b20a31",
-    "size":  12747742,
-    "release_notes":  "RepairPOS 3.1.6 — signup and session fixes\n\nFollow-up to the 3.1.5 cloud security release.\n\nFixed\n- New-account signup works again. The old dialog waited for an emailed 6-digit code, but no email service was ever configured on the server, so the code could never arrive. Signup is now a single step: shop name, email and password.\n- \"Forgot Password\" now shows an honest message instead of a dead email-code flow. Automated reset needs an email provider; until then, locked-out users contact support.\n- An expired or revoked cloud session is now detected properly. Cloud sync stops using the dead token, tells you to sign in again, and the saved session is discarded on the next launch so the prefilled login appears instead of silently failing.\n- Removed the unused OTP and password-reset client code, so the app no longer calls endpoints that do not exist.\n\nUnchanged\n- Every cloud endpoint still requires a real signed-in session, tokens are hashed and expire automatically, and per-account isolation for vaults, tickets and knowledgebase remains in place.\n- Passwords still use PBKDF2-HMAC-SHA256 with 100,000 iterations, so existing accounts keep working.",
-    "released_at":  "2026-12-02 23:03:20"
+    "version":  "3.1.7",
+    "download_url":  "https://github.com/JV885/RepairPOS-Release/releases/download/v3.1.7/RepairPOS_Setup_v3.1.7.exe",
+    "sha256":  "77c1eae547f420e92977140acb4a9a2a5edb5807d2ddf2c98f2515e284ffdf7f",
+    "size":  12783464,
+    "release_notes":  "RepairPOS v3.1.7 — AI Device Knowledgebase\n\nNew\n- AI Research button in the Device Knowledgebase (desktop and phone).\n- AI fills proven/tested LCD and battery cross-compatibility, bypass methods and required tools, scrap-board value in PHP, and look-alike cues that help tell similar phones apart.\n- Every AI result shows a VERIFIED or UNVERIFIED badge with its confidence and sources. Unverified rows are prefixed \"⚠ Unverified AI\" and are never treated as tested.\n- Manual entries are never overwritten. Untested AI output only fills empty fields.\n- Automatic weekly refresh (7-day check, max 8 models per run) plus \"Research All\" for an on-demand pass.\n- Look-alike / Distinguish field added to the model editor.\n\nFixes and reliability\n- Knowledgebase imports now merge by provenance and timestamp, so a phone push can never drop desktop-only data.\n- Immediate cloud push after stock, sale, repair, and knowledgebase changes.\n- Sign-in survives restarts and silent updates; login stays prefilled.\n- Manifest SHA-256 remains the primary integrity check for updates.",
+    "released_at":  "2026-12-03 02:14:43"
 }
