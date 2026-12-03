@@ -1,0 +1,11 @@
+{
+    "version":  "1.1.0",
+    "version_code":  7,
+    "version_name":  "1.1.0",
+    "apk_url":  "https://github.com/JV885/RepairPOS-Release/releases/download/v1.1.0/RepairPOS_Companion_Android_v1.1.0.apk",
+    "sha256":  "6da0ae352057842b22705e19e15f8f19f0ff835ad78818c6a46f845384f9e95d",
+    "size":  72210147,
+    "min_sdk":  28,
+    "release_notes":  "RepairPOS Companion v1.1.0 — the single Android app\n\nRepairPOS now ships one Android app: the Companion. The old \"RepairPOS by JV\"\nAndroid build is retired; the Windows workstation app remains Windows-only.\n\nNew in this release\n- AI knowledgebase research is now in the Companion: per-model research,\n  Research All, verified/unverified badges, source citations, look-alike\n  identification and a 7-day automatic refresh.\n- Open-source AI: research runs on OpenRouter\u0027s open-weight Llama 3.3 70B with\n  live web search. If OpenRouter is unavailable, the Worker falls back to\n  Cloudflare Workers AI (Llama 3.3 70B). Unverified output never replaces\n  tested compatibility or pricing; it is prefixed with \"⚠ Unverified AI:\".\n- New launcher icon (blue phone, orange wrench, green verified check).\n- In-app Android updates: checks the signed manifest, verifies SHA-256 and the\n  APK header, then opens Android\u0027s installer. Android always shows its own\n  install confirmation for direct APK releases.\n- All existing Companion features remain: saved login, two-way Cloudflare\n  vault sync, real-time refresh, repairs, inventory, barcode scanner and the\n  desktop-first merge rules that never drop workstation data.",
+    "released_at":  "2026-12-03 10:50:56"
+}
